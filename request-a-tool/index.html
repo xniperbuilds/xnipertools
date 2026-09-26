@@ -154,7 +154,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
 var reqType='New tool';
 document.querySelectorAll('#reqType .seg-btn').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#reqType .seg-btn').forEach(function(x){x.classList.remove('active');});b.classList.add('active');reqType=b.dataset.v;document.getElementById('rToolWrap').style.display=(reqType==='Change to an existing tool')?'':'none';});});
 function v(id){return (document.getElementById(id).value||'').trim();}
-var W3KEY='a2f7894f-12bf-4f3d-b7c0-3680c257269b';
+var W3KEY='40acba38-946d-4b86-b378-d6985ee4fbc7';
 document.getElementById('rSubmit').addEventListener('click',function(){
   var btn=this,name=v('rName'),email=v('rEmail'),wa=v('rWa'),idea=v('rIdea'),tool=v('rTool'),msg=document.getElementById('rMsg');
   if(!name||!email||!idea){msg.className='req-msg center err';msg.textContent='Please fill in your name, email and idea.';return;}

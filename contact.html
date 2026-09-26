@@ -160,7 +160,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
     var orig=btn.textContent;btn.disabled=true;btn.textContent='Sending…';status.textContent='';
     fetch('https://api.web3forms.com/submit',{
       method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({access_key:'a2f7894f-12bf-4f3d-b7c0-3680c257269b',subject:'✉️ Contact form — message from '+(n||'visitor'),from_name:'Xnipertools Contact',name:n,email:em,message:m,page_info:navigator.userAgent})
+      body:JSON.stringify({access_key:'40acba38-946d-4b86-b378-d6985ee4fbc7',subject:'✉️ Contact form — message from '+(n||'visitor'),from_name:'Xnipertools Contact',name:n,email:em,message:m,page_info:navigator.userAgent})
     }).then(function(r){return r.json();}).then(function(d){
       btn.disabled=false;btn.textContent=orig;
       if(d&&d.success){status.style.color='#16a34a';status.textContent='✓ Thanks, '+n+'! Your message has been sent — we usually reply within 1–2 days.';form.reset();}
