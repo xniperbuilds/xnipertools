@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var t='light';try{t=localStorage.getItem('xt_theme')||'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
+<!-- Google tag (gtag.js) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2G2RG8P4CJ');(function(){var loaded=false;function loadGA(){if(loaded)return;loaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-2G2RG8P4CJ';document.head.appendChild(s);}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){addEventListener(ev,loadGA,{once:true,passive:true});});setTimeout(loadGA,12000);})();</script>
+<meta name="google-adsense-account" content="ca-pub-1240154684287662">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1240154684287662" crossorigin="anonymous"></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel Workbook Inspector – Find Hidden Sheets &amp; Comments Free</title>
+<meta name="description" content="Check Excel .xlsx and .xlsm files for hidden sheets, very hidden tabs, comments, external links, macros, and metadata before sharing. Free, 100% in your browser.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Xnipertools">
+<meta name="theme-color" content="#0a0a12">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="canonical" href="https://xnipertools.com/excel-workbook-inspector/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xnipertools">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://xnipertools.com/excel-workbook-inspector/">
+<meta property="og:title" content="Excel Workbook Inspector – Find Hidden Sheets &amp; Comments Free">
+<meta property="og:description" content="Inspect .xlsx and .xlsm spreadsheets for hidden and very hidden sheets, hidden rows/columns, comments, external links, macros and metadata — 100% in your browser.">
+<meta property="og:image" content="https://xnipertools.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Excel Workbook Inspector – Find Hidden Sheets &amp; Comments">
+<meta name="twitter:description" content="Find hidden sheets, very hidden tabs, cell comments, macros and author metadata in Excel workbooks before sharing. Runs locally in your browser.">
+<meta name="twitter:image" content="https://xnipertools.com/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Excel Workbook Inspector","url":"https://xnipertools.com/excel-workbook-inspector/","description":"Inspect Excel .xlsx and .xlsm workbooks locally in your browser for hidden sheets, very hidden sheets, hidden rows and columns, comments, defined names, external links, macros, and document metadata.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my Excel file uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Your file never leaves your device. The inspector reads the .xlsx or .xlsm archive directly inside your browser using native browser APIs, so confidential quotes, payroll sheets, and client workbooks stay completely private."}},{"@type":"Question","name":"What is a 'very hidden' sheet in Excel?","acceptedAnswer":{"@type":"Answer","text":"A very hidden sheet (xlSheetVeryHidden) is a worksheet whose visibility is set to veryHidden inside workbook.xml. Unlike a normal hidden sheet, it does not appear when you right-click a sheet tab and choose Unhide — you normally have to open the VBA Editor (Alt+F11) to see or unhide it."}},{"@type":"Question","name":"Why does the tool say my workbook is encrypted?","acceptedAnswer":{"@type":"Answer","text":"When you set an open password on a .xlsx or .xlsm file, Excel wraps the entire workbook inside an encrypted OLE compound file instead of a plain ZIP archive. Open the workbook in Excel, go to File -> Info -> Protect Workbook -> Encrypt with Password, clear the password, save a copy, and inspect that copy."}},{"@type":"Question","name":"Does it support older .xls or .ods spreadsheet files?","acceptedAnswer":{"@type":"Answer","text":"No. Only modern Open XML Excel workbooks (.xlsx and .xlsm) are supported. If you have a legacy .xls (Excel 97-2003) or OpenDocument .ods file, open it in Excel or LibreOffice Calc and save it as .xlsx first."}},{"@type":"Question","name":"What is the safest way to share just one sheet with a client?","acceptedAnswer":{"@type":"Answer","text":"Export only the active customer-facing sheet as a PDF via File -> Export -> Create PDF/XPS (or Print -> Print Active Sheets to PDF). If the recipient must have a spreadsheet, copy only the client sheet into a brand-new workbook and inspect that new file before sending."}},{"@type":"Question","name":"Does the inspector catch both classic notes and modern threaded comments?","acceptedAnswer":{"@type":"Answer","text":"Yes. It reads both legacy cell comments (Notes in comments XML) and modern threaded comments (including reply threads and resolved status) and displays the cell reference, author, and text for each one."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://xnipertools.com/"},{"@type":"ListItem","position":2,"name":"Excel Workbook Inspector","item":"https://xnipertools.com/excel-workbook-inspector/"}]}</script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-latin.woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=20260711">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Xnipertools">
+<script src="/pwa.js" defer></script>
+<style>
+/* ===== Excel Workbook Inspector — tool-scoped styles (emerald identity, zero purple) ===== */
+body[data-tool="excel-workbook-inspector"]{
+  --ic:#10b981;
+  --xi-accent:#059669;
+  --xi-accent-hi:#10b981;
+  --xi-accent-ink:#34d399;
+  --xi-danger:#f87171;
+  --xi-danger-bg:rgba(239,68,68,.12);
+  --xi-danger-bd:rgba(239,68,68,.35);
+  --xi-warn:#fbbf24;
+  --xi-warn-bg:rgba(245,158,11,.13);
+  --xi-warn-bd:rgba(245,158,11,.36);
+  --xi-ok:#34d399;
+  --xi-ok-bg:rgba(16,185,129,.12);
+  --xi-ok-bd:rgba(16,185,129,.34);
+  --xi-info:#38bdf8;
+  --xi-info-bg:rgba(14,165,233,.12);
+  --xi-info-bd:rgba(14,165,233,.32);
+}
+[data-theme="light"] body[data-tool="excel-workbook-inspector"]{
+  --xi-accent-ink:#047857;
+  --xi-danger:#dc2626;
+  --xi-danger-bg:rgba(220,38,38,.08);
+  --xi-danger-bd:rgba(220,38,38,.28);
+  --xi-warn:#b45309;
+  --xi-warn-bg:rgba(217,119,6,.10);
+  --xi-warn-bd:rgba(217,119,6,.30);
+  --xi-ok:#047857;
+  --xi-ok-bg:rgba(5,150,105,.09);
+  --xi-ok-bd:rgba(5,150,105,.28);
+  --xi-info:#0369a1;
+  --xi-info-bg:rgba(2,132,199,.09);
+  --xi-info-bd:rgba(2,132,199,.26);
+}
+.xi-drop{position:relative;border-color:color-mix(in srgb,var(--ic) 34%,var(--border))}
+.xi-drop:hover,.xi-drop.over,.xi-drop:focus-visible{border-color:var(--ic);background:color-mix(in srgb,var(--ic) 9%,transparent);outline:none}
+.xi-drop .drop-inner b{color:var(--text)}
+.xi-drop-sub{display:block;font-size:.86rem;color:var(--muted);margin-top:4px}
+.xi-drop-badge{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:700;color:var(--xi-accent-ink);background:var(--xi-ok-bg);border:1px solid var(--xi-ok-bd)}
+
+/* progress */
+.xi-prog{display:none;margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--border)}
+.xi-prog.show{display:block}
+.xi-prog-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.86rem;font-weight:600;color:var(--text)}
+.xi-prog-bar{height:7px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-top:9px}
+.xi-prog-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#10b981,#059669);transition:width .18s ease}
+
+/* error / warning box */
+.xi-err{display:none;margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--xi-danger-bg);border:1px solid var(--xi-danger-bd);color:var(--xi-danger);font-size:.9rem;line-height:1.55}
+.xi-err.show{display:flex;gap:10px;align-items:flex-start}
+.xi-err.warn-only{background:var(--xi-warn-bg);border-color:var(--xi-warn-bd);color:var(--xi-warn)}
+.xi-err .e-ic{flex:none;font-size:1.1rem;line-height:1.35}
+.xi-err b{font-weight:700}
+
+/* file bar */
+.xi-filebar{display:flex;align-items:center;gap:14px;padding:13px 16px;border:1px solid var(--border);border-radius:14px;background:var(--surface);margin-top:16px;flex-wrap:wrap}
+.xi-file-ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.35rem;background:color-mix(in srgb,var(--ic) 16%,transparent);border:1px solid color-mix(in srgb,var(--ic) 36%,transparent)}
+.xi-file-meta{min-width:0;flex:1}
+.xi-file-name{font-weight:700;color:var(--text);word-break:break-word;font-size:.98rem}
+.xi-file-sub{font-size:.82rem;color:var(--muted);margin-top:2px}
+.xi-file-acts{display:flex;gap:8px;flex-wrap:wrap}
+.xi-file-acts .btn{padding:9px 14px;font-size:.84rem;border-radius:10px}
+.btn.xi-primary{background:linear-gradient(135deg,#10b981,#047857);box-shadow:0 8px 22px rgba(5,150,105,.30)}
+.btn.xi-primary:hover{box-shadow:0 12px 30px rgba(5,150,105,.42)}
+
+/* review before sharing summary */
+.xi-review{margin-top:18px;padding:20px;border-radius:16px;border:1px solid var(--border);background:var(--surface)}
+.xi-review.risk-high{border-color:var(--xi-danger-bd);background:linear-gradient(180deg,var(--xi-danger-bg),transparent 78%)}
+.xi-review.risk-med{border-color:var(--xi-warn-bd);background:linear-gradient(180deg,var(--xi-warn-bg),transparent 78%)}
+.xi-review.risk-clean{border-color:var(--xi-ok-bd);background:linear-gradient(180deg,var(--xi-ok-bg),transparent 78%)}
+.xi-rev-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.xi-rev-title{display:flex;align-items:center;gap:10px;font-size:1.08rem;font-weight:800;color:var(--text)}
+.xi-verdict{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase}
+.xi-verdict.high{background:var(--xi-danger-bg);color:var(--xi-danger);border:1px solid var(--xi-danger-bd)}
+.xi-verdict.med{background:var(--xi-warn-bg);color:var(--xi-warn);border:1px solid var(--xi-warn-bd)}
+.xi-verdict.clean{background:var(--xi-ok-bg);color:var(--xi-ok);border:1px solid var(--xi-ok-bd)}
+.xi-flags{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.xi-flag{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:10px;font-size:.82rem;font-weight:600;border:1px solid var(--border);background:var(--surface-2);color:var(--text)}
+.xi-flag.sev-high{background:var(--xi-danger-bg);border-color:var(--xi-danger-bd);color:var(--xi-danger)}
+.xi-flag.sev-warn{background:var(--xi-warn-bg);border-color:var(--xi-warn-bd);color:var(--xi-warn)}
+.xi-flag.sev-info{background:var(--xi-info-bg);border-color:var(--xi-info-bd);color:var(--xi-info)}
+.xi-flag.sev-ok{background:var(--xi-ok-bg);border-color:var(--xi-ok-bd);color:var(--xi-ok)}
+.xi-rec{margin-top:14px;padding:12px 14px;border-radius:12px;border-left:3px solid var(--ic);background:var(--surface-2);font-size:.88rem;line-height:1.55;color:var(--text)}
+.xi-review.risk-high .xi-rec{border-left-color:var(--xi-danger)}
+.xi-review.risk-med .xi-rec{border-left-color:var(--xi-warn)}
+
+/* KPI strip */
+.xi-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:16px}
+.xi-kpi{padding:13px 12px;border-radius:13px;background:var(--surface);border:1px solid var(--border);text-align:center}
+.xi-kpi .n{font-family:'Space Grotesk',sans-serif;font-size:1.45rem;font-weight:700;color:var(--text);line-height:1.1}
+.xi-kpi .n.alert{color:var(--xi-danger)}
+.xi-kpi .n.warn{color:var(--xi-warn)}
+.xi-kpi .n.ok{color:var(--xi-ok)}
+.xi-kpi .l{font-size:.73rem;color:var(--muted);margin-top:4px;font-weight:600}
+
+/* section blocks inside report */
+.xi-sec{margin-top:22px}
+.xi-sec-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.xi-sec-hd h3{font-size:1.02rem;font-weight:700;color:var(--text);margin:0;display:flex;align-items:center;gap:8px}
+.xi-cnt{font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--surface-2);border:1px solid var(--border);color:var(--muted)}
+
+/* worksheets table */
+.xi-tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:14px;background:var(--surface)}
+.xi-tbl{width:100%;border-collapse:collapse;font-size:.86rem;min-width:620px}
+.xi-tbl th{text-align:left;padding:11px 13px;font-size:.73rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:1px solid var(--border);background:var(--surface-2);font-weight:700;white-space:nowrap}
+.xi-tbl td{padding:11px 13px;border-bottom:1px solid var(--border);color:var(--text);vertical-align:top}
+.xi-tbl tr:last-child td{border-bottom:none}
+.xi-tbl tr.row-veryhidden td{background:color-mix(in srgb,var(--xi-danger) 7%,transparent)}
+.xi-tbl tr.row-hidden td{background:color-mix(in srgb,var(--xi-warn) 6%,transparent)}
+.xi-sh-name{font-weight:700;color:var(--text);word-break:break-word}
+.xi-sh-type{display:inline-block;margin-left:6px;font-size:.7rem;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--surface-2);border:1px solid var(--border);color:var(--muted);vertical-align:middle}
+.xi-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:.74rem;font-weight:700;white-space:nowrap}
+.xi-pill.vis{background:var(--xi-ok-bg);color:var(--xi-ok);border:1px solid var(--xi-ok-bd)}
+.xi-pill.hid{background:var(--xi-warn-bg);color:var(--xi-warn);border:1px solid var(--xi-warn-bd)}
+.xi-pill.vhid{background:var(--xi-danger-bg);color:var(--xi-danger);border:1px solid var(--xi-danger-bd)}
+.xi-pill.prot{background:var(--xi-info-bg);color:var(--xi-info);border:1px solid var(--xi-info-bd)}
+.xi-dim{font-family:'Space Grotesk',ui-monospace,monospace;font-size:.82rem;color:var(--muted);white-space:nowrap}
+.xi-subnote{display:block;font-size:.74rem;color:var(--muted);margin-top:2px}
+.xi-cmt-toggle{background:var(--surface-2);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.76rem;font-weight:700;padding:4px 9px;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.15s}
+.xi-cmt-toggle:hover{border-color:var(--ic);color:var(--xi-accent-ink)}
+.xi-cmt-row td{padding:0 13px 13px;background:var(--surface-2)!important}
+.xi-cmt-list{display:flex;flex-direction:column;gap:8px;padding-top:10px}
+.xi-cmt-item{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:var(--surface);font-size:.83rem}
+.xi-cmt-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:5px;font-size:.76rem;color:var(--muted)}
+.xi-cmt-ref{font-family:'Space Grotesk',ui-monospace,monospace;font-weight:700;color:var(--xi-accent-ink);background:var(--xi-ok-bg);border:1px solid var(--xi-ok-bd);padding:1px 7px;border-radius:6px}
+.xi-cmt-kind{font-weight:700;text-transform:uppercase;font-size:.68rem;letter-spacing:.04em;padding:1px 6px;border-radius:5px;background:var(--surface-2);border:1px solid var(--border);color:var(--muted)}
+.xi-cmt-txt{white-space:pre-wrap;word-break:break-word;color:var(--text);line-height:1.5}
+
+/* workbook details grid */
+.xi-grid2{display:grid;gap:14px;margin-top:18px}
+@media(min-width:740px){.xi-grid2{grid-template-columns:1fr 1fr}}
+.xi-card{padding:16px;border-radius:14px;border:1px solid var(--border);background:var(--surface)}
+.xi-card h4{font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.xi-kv{display:grid;grid-template-columns:minmax(108px,auto) 1fr;gap:7px 12px;font-size:.84rem}
+.xi-kv dt{color:var(--muted);font-weight:600}
+.xi-kv dd{color:var(--text);word-break:break-word;margin:0}
+.xi-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.xi-list li{padding:9px 11px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);font-size:.83rem;word-break:break-word}
+.xi-list li.flagged{border-color:var(--xi-warn-bd);background:var(--xi-warn-bg)}
+.xi-mono{font-family:'Space Grotesk',ui-monospace,monospace;font-size:.8rem;color:var(--muted);display:block;margin-top:3px;word-break:break-all}
+.xi-empty{font-size:.85rem;color:var(--muted)}
+.xi-details-box{margin-top:8px}
+.xi-details-box summary{cursor:pointer;font-size:.82rem;font-weight:700;color:var(--xi-accent-ink);user-select:none;padding:4px 0}
+.xi-report-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.xi-report-actions .btn{width:auto}
+
+[data-theme="light"] .xi-tbl-wrap,[data-theme="light"] .xi-card,[data-theme="light"] .xi-kpi,[data-theme="light"] .xi-filebar,[data-theme="light"] .xi-prog{background:#fff}
+[data-theme="light"] .xi-cmt-item{background:#fff}
+[data-theme="light"] .xi-review{background:#fff}
+[data-theme="light"] .xi-review.risk-high{background:linear-gradient(180deg,rgba(220,38,38,.07),#fff 68%)}
+[data-theme="light"] .xi-review.risk-med{background:linear-gradient(180deg,rgba(217,119,6,.08),#fff 68%)}
+[data-theme="light"] .xi-review.risk-clean{background:linear-gradient(180deg,rgba(5,150,105,.07),#fff 68%)}
+</style>
+</head>
+<body data-tool="excel-workbook-inspector">
+<div id="loader"><div class="loader-x">X</div></div>
+<div class="aurora"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
+<div class="grain"></div>
+
+<header class="site">
+  <div class="container nav">
+    <a href="/" class="logo"><span class="x">X</span><span>Xniper<b>tools</b></span></a>
+    <input type="checkbox" id="navToggle" class="nav-toggle">
+    <label for="navToggle" class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></label>
+    <nav class="nav-links">
+      <a href="/guides/">Guides</a>
+      <a href="/#why">Why us</a>
+      <a href="/request-a-tool/">Request a Tool</a>
+      <a href="/report-bug/">Report a Bug</a>
+      <a href="/about">About</a>
+      <a href="https://xniperarcade.me/" class="btn games" aria-label="Play free games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg>Games</a>
+      <a href="/#tools" class="btn">Explore Tools</a>
+    </nav>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light/dark theme">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="/">Home</a><span class="sep">/</span><span>Productivity</span><span class="sep">/</span><span>Excel Workbook Inspector</span></div>
+
+  <div class="tool-head">
+    <div class="ic">📊</div>
+    <div>
+      <h1>Excel Workbook Inspector</h1>
+      <p>Audit any <b>.xlsx</b> or <b>.xlsm</b> spreadsheet for <b>hidden &amp; very hidden sheets</b>, hidden rows/columns, cell comments, external links, macros and metadata before sharing. <b>Your file never leaves your device.</b></p>
+    </div>
+  </div>
+
+  <div class="tool-box">
+    <div class="drop xi-drop" id="xiDrop" role="button" tabindex="0" aria-label="Choose or drop an Excel .xlsx or .xlsm workbook">
+      <input type="file" id="xiFile" accept=".xlsx,.xlsm,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel.sheet.macroEnabled.12" hidden>
+      <div class="drop-inner">
+        📊 <b>Click to choose an Excel workbook</b> or drag &amp; drop here
+        <span class="xi-drop-sub">Supports .xlsx and .xlsm files (up to ~50 MB) · Instant client-side audit</span>
+        <span class="xi-drop-badge">🔒 Your file never leaves your device</span>
+      </div>
+    </div>
+
+    <div class="xi-prog" id="xiProg" role="status" aria-live="polite">
+      <div class="xi-prog-top">
+        <span id="xiProgText">Reading workbook…</span>
+        <span id="xiProgPct">0%</span>
+      </div>
+      <div class="xi-prog-bar"><i id="xiProgFill"></i></div>
+    </div>
+
+    <div class="xi-err" id="xiErr" role="alert" aria-live="assertive"></div>
+
+    <div id="xiReport" style="display:none">
+      <div class="xi-filebar">
+        <div class="xi-file-ic">📗</div>
+        <div class="xi-file-meta">
+          <div class="xi-file-name" id="xiFileName">workbook.xlsx</div>
+          <div class="xi-file-sub" id="xiFileMeta">—</div>
+        </div>
+        <div class="xi-file-acts">
+          <button type="button" class="btn xi-primary" id="xiCopyTop">⧉ Copy report</button>
+          <button type="button" class="btn ghost" id="xiDlTop">⬇ Download .txt</button>
+          <button type="button" class="btn ghost" id="xiReset">Inspect another</button>
+        </div>
+      </div>
+
+      <!-- Review before sharing -->
+      <section class="xi-review" id="xiReview" aria-labelledby="xiRevHeading">
+        <div class="xi-rev-head">
+          <div class="xi-rev-title" id="xiRevHeading">🛡️ Review before sharing</div>
+          <span class="xi-verdict" id="xiVerdict">—</span>
+        </div>
+        <div class="xi-flags" id="xiFlags"></div>
+        <div class="xi-rec" id="xiRec"></div>
+      </section>
+
+      <!-- KPI summary -->
+      <div class="xi-kpis" id="xiKpis"></div>
+
+      <!-- Worksheets & Chart sheets -->
+      <section class="xi-sec" aria-labelledby="xiSheetsHeading">
+        <div class="xi-sec-hd">
+          <h3 id="xiSheetsHeading">📑 Sheets in workbook order <span class="xi-cnt" id="xiSheetCount">0</span></h3>
+        </div>
+        <div class="xi-tbl-wrap">
+          <table class="xi-tbl">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Sheet name</th>
+                <th>Visibility</th>
+                <th>Data range</th>
+                <th>Hidden rows</th>
+                <th>Hidden cols</th>
+                <th>Comments</th>
+                <th>Protection</th>
+              </tr>
+            </thead>
+            <tbody id="xiSheetsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Workbook-level metadata & internals -->
+      <div class="xi-grid2">
+        <section class="xi-card" aria-labelledby="xiPropsHeading">
+          <h4 id="xiPropsHeading">👤 Document properties</h4>
+          <dl class="xi-kv" id="xiPropsList"></dl>
+        </section>
+
+        <section class="xi-card" aria-labelledby="xiSecHeading">
+          <h4 id="xiSecHeading">⚙️ Macros, security &amp; embedded files</h4>
+          <dl class="xi-kv" id="xiSecList"></dl>
+        </section>
+
+        <section class="xi-card" aria-labelledby="xiNamesHeading">
+          <h4 id="xiNamesHeading">🏷️ Defined names <span class="xi-cnt" id="xiNamesCount">0</span></h4>
+          <div id="xiNamesBody"></div>
+        </section>
+
+        <section class="xi-card" aria-labelledby="xiLinksHeading">
+          <h4 id="xiLinksHeading">🔗 External links <span class="xi-cnt" id="xiLinksCount">0</span></h4>
+          <div id="xiLinksBody"></div>
+        </section>
+      </div>
+
+      <div class="xi-report-actions">
+        <button type="button" class="btn xi-primary" id="xiCopyBot">⧉ Copy report (plain text)</button>
+        <button type="button" class="btn ghost" id="xiDlBot">⬇ Download report (.txt)</button>
+      </div>
+    </div>
+
+    <div class="secure-note">🔒 100% Private: your file never leaves your device — all inspection runs locally in your browser.</div>
+  </div>
+
+  <article class="article reveal">
+    <h2>Check Excel workbooks for hidden sheets and internal data before sharing</h2>
+    <p>Sending a spreadsheet directly to a customer, vendor, or partner is one of the easiest ways to leak internal numbers by mistake. A contractor quote workbook often has a clean customer-facing <b>Quote</b> tab sitting right next to hidden cost breakdowns, supplier pricing tables, margin formulas, draft comments, or even a <b>very hidden</b> sheet that does not appear in Excel's normal Unhide menu.</p>
+    <p>This free <b>Excel Workbook Inspector</b> unpacks your <code>.xlsx</code> or <code>.xlsm</code> file right inside your browser and gives you a clear pre-share checklist: every worksheet and chart sheet in order, hidden rows and columns, classic notes and threaded comments, defined names, external links, VBA macros, embedded objects, protected sheets, and saved document properties such as author and company name. <b>Your file never leaves your device.</b></p>
+
+    <h3>How to use the Excel Workbook Inspector</h3>
+    <ol>
+      <li>Click the drop box above or drag and drop any <b>.xlsx</b> or <b>.xlsm</b> file onto the page.</li>
+      <li>Review the <b>Review before sharing</b> banner at the top for high-priority flags and a plain-English sharing suggestion.</li>
+      <li>Check the <b>Sheets in workbook order</b> table for hidden or <b>very hidden</b> tabs, hidden rows/columns, and expandable cell comments.</li>
+      <li>Scan the <b>Document properties</b>, <b>Defined names</b>, <b>External links</b>, and <b>Macros</b> cards for leftover internal paths, author names, or code.</li>
+      <li>Use <b>Copy report</b> or <b>Download report (.txt)</b> if you want to save the audit log or send it to a teammate.</li>
+    </ol>
+
+    <h3>What does "Very hidden" mean in Excel?</h3>
+    <p>Excel actually has three sheet visibility states stored in <code>xl/workbook.xml</code>: <b>Visible</b>, <b>Hidden</b>, and <b>Very hidden</b> (<code>state="veryHidden"</code>, known as <code>xlSheetVeryHidden</code> in VBA). When a sheet is marked <b>Hidden</b>, anyone can right-click a tab at the bottom of Excel and choose <b>Unhide</b>. When a sheet is marked <b>Very hidden</b>, it disappears from the Unhide menu completely — many people forget it is still sitting inside the workbook, carrying old cost sheets, lookup tables, or confidential notes.</p>
+
+    <h3>How to unhide sheets in Excel (including Very Hidden sheets)</h3>
+    <ul>
+      <li><b>Regular Hidden sheets:</b> Right-click any visible sheet tab at the bottom of Excel, click <b>Unhide…</b>, pick the hidden sheet from the list, and click <b>OK</b>.</li>
+      <li><b>Very Hidden sheets:</b> Press <b>Alt + F11</b> (Windows) or <b>Fn + Option + F11</b> (Mac) to open the Visual Basic Editor. Press <b>F4</b> to open the Properties window, click the sheet under <b>Microsoft Excel Objects</b> in the Project Explorer, and change <b>Visible</b> from <code>2 - xlSheetVeryHidden</code> to <code>-1 - xlSheetVisible</code>.</li>
+      <li>Once visible, delete any internal tabs you do not want to share, or move the customer tab into a fresh workbook.</li>
+    </ul>
+
+    <h3>How to export only one sheet as a PDF</h3>
+    <p>If your recipient only needs to read a quote, invoice, or summary — and does not need live formulas — sending a single-sheet PDF eliminates hidden-tab leaks altogether:</p>
+    <ol>
+      <li>Click the customer-facing tab (for example, <b>Quote</b>) so it is the active sheet.</li>
+      <li>Go to <b>File → Export → Create PDF/XPS</b> (or <b>File → Save As</b> and choose <b>PDF</b>), click <b>Options…</b>, make sure <b>Active sheet(s)</b> is selected instead of <b>Entire workbook</b>, and save.</li>
+      <li>Alternatively, go to <b>File → Print</b>, choose <b>Microsoft Print to PDF</b> (or <b>Save as PDF</b> on Mac), confirm <b>Print Active Sheets</b> is selected, and print to a PDF file.</li>
+    </ol>
+
+    <h3>Other hidden items worth checking before sending</h3>
+    <p>Even if every sheet tab is visible, spreadsheets can quietly carry internal context: <b>hidden rows and columns</b> that hold unit costs or markup math, <b>cell comments and threaded comments</b> from internal reviews, <b>hidden defined names</b> referencing old pricing ranges, <b>external links</b> exposing local folder paths like <code>C:\Users\...\Costs.xlsx</code>, <b>embedded files</b>, and <b>document properties</b> containing the creator's name or company. Checking the file here takes two seconds and catches all of them before you hit send.</p>
+  </article>
+
+  <!-- ===== FAQ ===== -->
+  <div class="section">
+    <div class="sec-head"><div class="ic">❓</div><h2>FAQ</h2></div>
+    <div class="xt-faq">
+      <details><summary>Is my Excel file uploaded to a server?</summary><p>No. Your file never leaves your device. The inspector reads the .xlsx or .xlsm archive directly inside your browser using native browser APIs, so confidential quotes, payroll sheets, and client workbooks stay completely private.</p></details>
+      <details><summary>What is a 'very hidden' sheet in Excel?</summary><p>A very hidden sheet (xlSheetVeryHidden) is a worksheet whose visibility is set to veryHidden inside workbook.xml. Unlike a normal hidden sheet, it does not appear when you right-click a sheet tab and choose Unhide — you normally have to open the VBA Editor (Alt+F11) to see or unhide it.</p></details>
+      <details><summary>Why does the tool say my workbook is encrypted?</summary><p>When you set an open password on a .xlsx or .xlsm file, Excel wraps the entire workbook inside an encrypted OLE compound file instead of a plain ZIP archive. Open the workbook in Excel, go to File -&gt; Info -&gt; Protect Workbook -&gt; Encrypt with Password, clear the password, save a copy, and inspect that copy.</p></details>
+      <details><summary>Does it support older .xls or .ods spreadsheet files?</summary><p>No. Only modern Open XML Excel workbooks (.xlsx and .xlsm) are supported. If you have a legacy .xls (Excel 97-2003) or OpenDocument .ods file, open it in Excel or LibreOffice Calc and save it as .xlsx first.</p></details>
+      <details><summary>What is the safest way to share just one sheet with a client?</summary><p>Export only the active customer-facing sheet as a PDF via File -&gt; Export -&gt; Create PDF/XPS (or Print -&gt; Print Active Sheets to PDF). If the recipient must have a spreadsheet, copy only the client sheet into a brand-new workbook and inspect that new file before sending.</p></details>
+      <details><summary>Does the inspector catch both classic notes and modern threaded comments?</summary><p>Yes. It reads both legacy cell comments (Notes in comments XML) and modern threaded comments (including reply threads and resolved status) and displays the cell reference, author, and text for each one.</p></details>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="sec-head"><div class="ic">✨</div><h2>More tools</h2></div>
+    <div class="grid">
+      <a href="../csv-to-json/" class="card"><div class="ico">🔄</div><h3>CSV to JSON</h3><p>Convert CSV to JSON and JSON to CSV in your browser.</p><span class="go">Open tool →</span></a>
+      <a href="../cheat-sheets/" class="card"><div class="ico">📚</div><h3>Cheat Sheets</h3><p>Excel formulas &amp; keyboard shortcuts, ready to print.</p><span class="go">Open tool →</span></a>
+      <a href="/#tools" class="card"><div class="ico">✨</div><h3>All Tools</h3><p>Browse every free tool.</p><span class="go">Explore →</span></a>
+    </div>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand"><a href="/" class="logo"><span class="x">X</span><span>Xniper<b>tools</b></span></a><p>Free online tools — fast, simple and beautiful. Everything you need, in one place.</p><div class="socials"><a href="https://instagram.com/xniperr" target="_blank" rel="noopener" class="social-ig" aria-label="Follow Xnipertools on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg><span>Follow on Instagram</span></a></div></div>
+      <div class="foot-col"><h4>Tools</h4><a href="../csv-to-json/">CSV to JSON</a><a href="../cheat-sheets/">Cheat Sheets</a><a href="/#tools">All Tools</a></div>
+      <div class="foot-col"><h4>Company</h4><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/report-bug/">Report a Bug</a></div>
+    </div>
+    <div class="foot-bottom">© <span id="year">2026</span> Xnipertools · All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('load',function(){document.getElementById('loader').classList.add('hide');});
+setTimeout(function(){document.getElementById('loader').classList.add('hide');},1600);
+document.getElementById('year').textContent=new Date().getFullYear();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+(function(){
+  'use strict';
+  var $=function(id){return document.getElementById(id);};
+  var utf8=new TextDecoder('utf-8',{fatal:false});
+
+  function yieldUI(){return new Promise(function(r){setTimeout(r,0);});}
+  function fmtSize(b){
+    if(b<1024)return b+' B';
+    if(b<1048576)return (b/1024).toFixed(1)+' KB';
+    return (b/1048576).toFixed(2)+' MB';
+  }
+  function escHtml(s){
+    return String(s==null?'':s)
+      .replace(/&/g,'&amp;')
+      .replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;');
+  }
+  function colLetter(n){
+    var s='';
+    while(n>0){var m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26);}
+    return s;
+  }
+  function fmtDate(raw){
+    if(!raw)return '';
+    var d=new Date(raw);
+    if(isNaN(d.getTime()))return raw;
+    return d.toISOString().replace('T',' ').replace(/\.\d+Z$/,' UTC').replace(/Z$/,' UTC');
+  }
+  function setProgress(pct,msg){
+    var p=$('xiProg');
+    p.classList.add('show');
+    $('xiProgText').textContent=msg;
+    $('xiProgPct').textContent=Math.round(pct)+'%';
+    $('xiProgFill').style.width=Math.max(0,Math.min(100,pct))+'%';
+  }
+  function hideProgress(){$('xiProg').classList.remove('show');}
+  function showError(msg,isWarn){
+    var el=$('xiErr');
+    el.className='xi-err show'+(isWarn?' warn-only':'');
+    el.innerHTML='<span class="e-ic">'+(isWarn?'⚠️':'❌')+'</span><div>'+escHtml(msg)+'</div>';
+  }
+  function clearError(){
+    var el=$('xiErr');
+    el.className='xi-err';
+    el.innerHTML='';
+  }
+
+  /* ===== Native ZIP central directory parser + DecompressionStream ===== */
+  function readU64(dv,off){
+    var lo=dv.getUint32(off,true), hi=dv.getUint32(off+4,true);
+    return hi*4294967296+lo;
+  }
+
+  function parseZipIndex(bytes){
+    var len=bytes.length;
+    if(len<22)throw new Error('CORRUPT_ZIP');
+    var dv=new DataView(bytes.buffer,bytes.byteOffset,len);
+    var minOff=Math.max(0,len-65557);
+    var eocd=-1;
+    for(var i=len-22;i>=minOff;i--){
+      if(dv.getUint32(i,true)===0x06054b50){
+        var cLen=dv.getUint16(i+20,true);
+        if(i+22+cLen===len){eocd=i;break;}
+      }
+    }
+    if(eocd<0){
+      var hasPK=(bytes[0]===0x50&&bytes[1]===0x4b);
+      throw new Error(hasPK?'CORRUPT_ZIP':'NOT_ZIP');
+    }
+
+    var cdEntries=dv.getUint16(eocd+10,true);
+    var cdSize=dv.getUint32(eocd+12,true);
+    var cdOffset=dv.getUint32(eocd+16,true);
+
+    // ZIP64 End of Central Directory support (for large archives)
+    if(cdEntries===0xFFFF||cdSize===0xFFFFFFFF||cdOffset===0xFFFFFFFF){
+      var loc=eocd-20;
+      if(loc>=0&&dv.getUint32(loc,true)===0x07064b50){
+        var z64Off=readU64(dv,loc+8);
+        if(z64Off>=0&&z64Off+56<=len&&dv.getUint32(z64Off,true)===0x06064b50){
+          cdEntries=readU64(dv,z64Off+32);
+          cdSize=readU64(dv,z64Off+40);
+          cdOffset=readU64(dv,z64Off+48);
+        }
+      }
+    }
+
+    if(cdOffset>len||cdOffset+cdSize>len){
+      throw new Error('CORRUPT_ZIP');
+    }
+
+    var entries=[];
+    var byLower=Object.create(null);
+    var pos=cdOffset;
+    var end=cdOffset+cdSize;
+
+    for(var n=0;n<cdEntries;n++){
+      if(pos+46>end||dv.getUint32(pos,true)!==0x02014b50){
+        throw new Error('CORRUPT_ZIP');
+      }
+      var flags=dv.getUint16(pos+8,true);
+      var method=dv.getUint16(pos+10,true);
+      var compSize=dv.getUint32(pos+20,true);
+      var uncompSize=dv.getUint32(pos+24,true);
+      var nameLen=dv.getUint16(pos+28,true);
+      var extraLen=dv.getUint16(pos+30,true);
+      var commentLen=dv.getUint16(pos+32,true);
+      var localOffset=dv.getUint32(pos+42,true);
+
+      var nameStart=pos+46;
+      var extraStart=nameStart+nameLen;
+      var nextPos=extraStart+extraLen+commentLen;
+      if(nextPos>end)throw new Error('CORRUPT_ZIP');
+
+      var rawName=utf8.decode(bytes.subarray(nameStart,nameStart+nameLen));
+      var normName=rawName.replace(/\\/g,'/').replace(/^\/+/,'');
+
+      // ZIP64 extra field
+      if(uncompSize===0xFFFFFFFF||compSize===0xFFFFFFFF||localOffset===0xFFFFFFFF){
+        var ep=extraStart, eEnd=extraStart+extraLen;
+        while(ep+4<=eEnd){
+          var hid=dv.getUint16(ep,true);
+          var hsz=dv.getUint16(ep+2,true);
+          ep+=4;
+          if(hid===0x0001&&ep+hsz<=eEnd){
+            var zp=ep;
+            if(uncompSize===0xFFFFFFFF&&zp+8<=ep+hsz){uncompSize=readU64(dv,zp);zp+=8;}
+            if(compSize===0xFFFFFFFF&&zp+8<=ep+hsz){compSize=readU64(dv,zp);zp+=8;}
+            if(localOffset===0xFFFFFFFF&&zp+8<=ep+hsz){localOffset=readU64(dv,zp);zp+=8;}
+            break;
+          }
+          ep+=hsz;
+        }
+      }
+
+      var entry={
+        name:normName,
+        flags:flags,
+        method:method,
+        compSize:compSize,
+        uncompSize:uncompSize,
+        localOffset:localOffset
+      };
+      entries.push(entry);
+      if(normName&&normName[normName.length-1]!=='/'){
+        byLower[normName.toLowerCase()]=entry;
+      }
+      pos=nextPos;
+    }
+
+    return {bytes:bytes,dv:dv,entries:entries,byLower:byLower};
+  }
+
+  async function inflateRaw(u8){
+    if(typeof DecompressionStream==='undefined'){
+      throw new Error('NO_DECOMPRESSION_STREAM');
+    }
+    var stream=new Blob([u8]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    var ab=await new Response(stream).arrayBuffer();
+    return new Uint8Array(ab);
+  }
+
+  async function readZipEntryBytes(zip,path){
+    if(!path)return null;
+    var norm=path.replace(/\\/g,'/').replace(/^\/+/,'').toLowerCase();
+    var entry=zip.byLower[norm];
+    if(!entry)return null;
+    if((entry.flags&1)!==0)throw new Error('ZIP_ENCRYPTED');
+    var lo=entry.localOffset;
+    if(lo+30>zip.bytes.length||zip.dv.getUint32(lo,true)!==0x04034b50){
+      throw new Error('CORRUPT_ZIP');
+    }
+    var lNameLen=zip.dv.getUint16(lo+26,true);
+    var lExtraLen=zip.dv.getUint16(lo+28,true);
+    var dataStart=lo+30+lNameLen+lExtraLen;
+    var dataEnd=dataStart+entry.compSize;
+    if(dataEnd>zip.bytes.length)throw new Error('CORRUPT_ZIP');
+
+    var slice=zip.bytes.subarray(dataStart,dataEnd);
+    if(entry.method===0)return slice;
+    if(entry.method===8){
+      try{
+        return await inflateRaw(slice);
+      }catch(e){
+        throw new Error('CORRUPT_ZIP');
+      }
+    }
+    throw new Error('UNSUPPORTED_METHOD:'+entry.method);
+  }
+
+  async function readZipText(zip,path){
+    var b=await readZipEntryBytes(zip,path);
+    return b?utf8.decode(b):null;
+  }
+
+  /* ===== XML helpers (namespace-safe via DOMParser) ===== */
+  var xmlParser=new DOMParser();
+  function parseXml(text){
+    if(!text)return null;
+    var doc=xmlParser.parseFromString(text,'application/xml');
+    if(doc.getElementsByTagName('parsererror').length){
+      throw new Error('CORRUPT_XML');
+    }
+    return doc;
+  }
+  function byLocal(root,name){
+    if(!root)return [];
+    return Array.from(root.getElementsByTagNameNS('*',name));
+  }
+  function firstLocal(root,name){
+    if(!root)return null;
+    var list=root.getElementsByTagNameNS('*',name);
+    return list.length?list[0]:null;
+  }
+  function attrVal(el,localName){
+    if(!el)return null;
+    var direct=el.getAttribute(localName);
+    if(direct!==null)return direct;
+    var attrs=el.attributes;
+    for(var i=0;i<attrs.length;i++){
+      if(attrs[i].localName===localName)return attrs[i].value;
+    }
+    return null;
+  }
+  function isTruthyAttr(v){return v==='1'||v==='true'||v==='TRUE';}
+
+  function resolvePartPath(basePart,target){
+    if(!target)return '';
+    var t=target.replace(/\\/g,'/');
+    if(t[0]==='/')return t.replace(/^\/+/,'');
+    var baseDir=basePart.indexOf('/')>=0?basePart.slice(0,basePart.lastIndexOf('/')+1):'';
+    var parts=(baseDir+t).split('/');
+    var out=[];
+    for(var i=0;i<parts.length;i++){
+      var seg=parts[i];
+      if(!seg||seg==='.')continue;
+      if(seg==='..')out.pop();
+      else out.push(seg);
+    }
+    return out.join('/');
+  }
+
+  function relsPathFor(partPath){
+    var idx=partPath.lastIndexOf('/');
+    if(idx<0)return '_rels/'+partPath+'.rels';
+    return partPath.slice(0,idx+1)+'_rels/'+partPath.slice(idx+1)+'.rels';
+  }
+
+  async function readRels(zip,partPath){
+    var rp=partPath?relsPathFor(partPath):'_rels/.rels';
+    var txt=await readZipText(zip,rp);
+    var map=Object.create(null);
+    var list=[];
+    if(!txt)return {byId:map,list:list};
+    var doc=parseXml(txt);
+    var rels=byLocal(doc,'Relationship');
+    for(var i=0;i<rels.length;i++){
+      var r=rels[i];
+      var id=attrVal(r,'Id')||'';
+      var type=attrVal(r,'Type')||'';
+      var target=attrVal(r,'Target')||'';
+      var mode=attrVal(r,'TargetMode')||'';
+      var item={
+        id:id,
+        type:type,
+        target:target,
+        external:mode.toLowerCase()==='external',
+        resolved:mode.toLowerCase()==='external'?target:resolvePartPath(partPath,target)
+      };
+      map[id]=item;
+      list.push(item);
+    }
+    return {byId:map,list:list};
+  }
+
+  function mergeIntervals(intervals){
+    if(!intervals.length)return [];
+    intervals.sort(function(a,b){return a[0]-b[0]||a[1]-b[1];});
+    var merged=[intervals[0].slice()];
+    for(var i=1;i<intervals.length;i++){
+      var cur=intervals[i], last=merged[merged.length-1];
+      if(cur[0]<=last[1]+1){
+        if(cur[1]>last[1])last[1]=cur[1];
+      }else{
+        merged.push(cur.slice());
+      }
+    }
+    return merged;
+  }
+
+  function formatColRanges(merged){
+    if(!merged.length)return '';
+    var parts=[];
+    var maxShow=3;
+    for(var i=0;i<Math.min(merged.length,maxShow);i++){
+      var a=merged[i][0], b=merged[i][1];
+      parts.push(a===b?colLetter(a):colLetter(a)+'–'+colLetter(b));
+    }
+    if(merged.length>maxShow)parts.push('+'+(merged.length-maxShow)+' more');
+    return parts.join(', ');
+  }
+
+  /* ===== Parse a worksheet / chartsheet / macrosheet XML ===== */
+  async function inspectSheetXml(xmlText,sheetType){
+    var info={
+      dimension:'',
+      hiddenRows:0,
+      hiddenCols:0,
+      hiddenColsLabel:'',
+      protected:false,
+      protectionHasPassword:false
+    };
+    if(!xmlText)return info;
+
+    // Fast path for very large worksheets (> 8 MB uncompressed) so UI never stalls
+    if(xmlText.length>8*1024*1024){
+      var sdOpen=xmlText.search(/<(?:\w+:)?sheetData\b/);
+      var sdClose=xmlText.search(/<\/(?:\w+:)?sheetData\s*>/);
+      var headXml=sdOpen>=0?xmlText.slice(0,sdOpen):xmlText.slice(0,262144);
+      var tailXml=sdClose>=0?xmlText.slice(sdClose):'';
+
+      // Extract dimension, cols, sheetProtection via DOMParser on small wrapper
+      var dimMatch=headXml.match(/<(?:\w+:)?dimension\b[^>]*\bref="([^"]+)"/i);
+      if(dimMatch)info.dimension=dimMatch[1];
+
+      var colsMatch=headXml.match(/<(?:\w+:)?cols\b[^>]*>[\s\S]*?<\/(?:\w+:)?cols>/i);
+      if(colsMatch){
+        try{
+          var cDoc=parseXml(colsMatch[0]);
+          var colEls=byLocal(cDoc,'col');
+          var ivs=[];
+          for(var ci=0;ci<colEls.length;ci++){
+            if(isTruthyAttr(attrVal(colEls[ci],'hidden'))){
+              var mn=parseInt(attrVal(colEls[ci],'min'),10);
+              var mx=parseInt(attrVal(colEls[ci],'max'),10);
+              if(mn>=1&&mx>=mn)ivs.push([mn,mx]);
+            }
+          }
+          var mergedC=mergeIntervals(ivs);
+          for(var mi=0;mi<mergedC.length;mi++)info.hiddenCols+=(mergedC[mi][1]-mergedC[mi][0]+1);
+          info.hiddenColsLabel=formatColRanges(mergedC);
+        }catch(e){}
+      }
+
+      var protMatch=(tailXml||xmlText).match(/<(?:\w+:)?sheetProtection\b([^>]*)\/?>/i);
+      if(protMatch){
+        info.protected=true;
+        info.protectionHasPassword=/\b(password|hashValue)="[^"]+"/i.test(protMatch[1]);
+      }
+
+      if(sdOpen>=0){
+        var bodyStart=sdOpen;
+        var bodyEnd=sdClose>=0?sdClose:xmlText.length;
+        var rowRe=/<(?:\w+:)?row\b[^>]*\bhidden="(?:1|true)"[^>]*>/gi;
+        rowRe.lastIndex=bodyStart;
+        var steps=0;
+        var m;
+        while((m=rowRe.exec(xmlText))!==null){
+          if(m.index>=bodyEnd)break;
+          info.hiddenRows++;
+          if(++steps%20000===0)await yieldUI();
+        }
+      }
+      return info;
+    }
+
+    var doc=parseXml(xmlText);
+    var dimEl=firstLocal(doc,'dimension');
+    if(dimEl){
+      info.dimension=attrVal(dimEl,'ref')||'';
+    }
+    if(sheetType==='Chart sheet'&&!info.dimension){
+      info.dimension='Chart';
+    }
+
+    var protEl=firstLocal(doc,'sheetProtection');
+    if(protEl){
+      info.protected=true;
+      info.protectionHasPassword=!!(attrVal(protEl,'password')||attrVal(protEl,'hashValue'));
+    }
+
+    // Hidden columns (merge [min, max] intervals)
+    var colEls=byLocal(doc,'col');
+    var intervals=[];
+    for(var i=0;i<colEls.length;i++){
+      if(isTruthyAttr(attrVal(colEls[i],'hidden'))){
+        var cMin=parseInt(attrVal(colEls[i],'min'),10);
+        var cMax=parseInt(attrVal(colEls[i],'max'),10);
+        if(cMin>=1&&cMax>=cMin)intervals.push([cMin,cMax]);
+      }
+    }
+    var merged=mergeIntervals(intervals);
+    for(var j=0;j<merged.length;j++){
+      info.hiddenCols+=(merged[j][1]-merged[j][0]+1);
+    }
+    info.hiddenColsLabel=formatColRanges(merged);
+
+    // Hidden rows
+    var rows=byLocal(doc,'row');
+    for(var r=0;r<rows.length;r++){
+      if(isTruthyAttr(attrVal(rows[r],'hidden')))info.hiddenRows++;
+    }
+    return info;
+  }
+
+  /* ===== Parse comments & threaded comments ===== */
+  function extractCommentText(el){
+    var ts=byLocal(el,'t');
+    if(ts.length){
+      var out='';
+      for(var i=0;i<ts.length;i++)out+=ts[i].textContent||'';
+      return out.trim();
+    }
+    return (el.textContent||'').trim();
+  }
+
+  async function parseLegacyComments(zip,partPath){
+    var txt=await readZipText(zip,partPath);
+    if(!txt)return [];
+    var doc=parseXml(txt);
+    var authors=byLocal(doc,'author').map(function(a){return (a.textContent||'').trim();});
+    var cmts=byLocal(doc,'comment');
+    var out=[];
+    for(var i=0;i<cmts.length;i++){
+      var c=cmts[i];
+      var ref=attrVal(c,'ref')||'';
+      var aid=parseInt(attrVal(c,'authorId'),10);
+      var author=(!isNaN(aid)&&authors[aid])?authors[aid]:'';
+      var tEl=firstLocal(c,'text');
+      var body=tEl?extractCommentText(tEl):'';
+      out.push({ref:ref,author:author,text:body,kind:'note',resolved:false,isReply:false,date:''});
+    }
+    return out;
+  }
+
+  async function parseThreadedComments(zip,partPath,personsMap){
+    var txt=await readZipText(zip,partPath);
+    if(!txt)return [];
+    var doc=parseXml(txt);
+    var items=byLocal(doc,'threadedComment');
+    var out=[];
+    for(var i=0;i<items.length;i++){
+      var tc=items[i];
+      var ref=attrVal(tc,'ref')||'';
+      var pid=attrVal(tc,'personId')||'';
+      var author=personsMap[pid]||'';
+      var tEl=firstLocal(tc,'text');
+      var body=tEl?(tEl.textContent||'').trim():'';
+      var resolved=isTruthyAttr(attrVal(tc,'done'));
+      var isReply=!!attrVal(tc,'parentId');
+      var date=fmtDate(attrVal(tc,'dT')||'');
+      out.push({ref:ref,author:author,text:body,kind:'threaded',resolved:resolved,isReply:isReply,date:date});
+    }
+    return out;
+  }
+
+  /* ===== Main workbook inspection pipeline ===== */
+  async function inspectWorkbookFile(file){
+    var name=file.name||'workbook.xlsx';
+    var lowerName=name.toLowerCase();
+
+    if(file.size===0){
+      throw {code:'EMPTY',message:'This file is empty (0 bytes). Please select a valid .xlsx or .xlsm workbook.'};
+    }
+    if(lowerName.endsWith('.ods')){
+      throw {code:'UNSUPPORTED_FORMAT',warn:true,message:'OpenDocument (.ods) spreadsheets are not supported. Only modern Excel .xlsx and .xlsm files can be inspected — open the file in Excel or LibreOffice Calc and save it as .xlsx first.'};
+    }
+
+    setProgress(8,'Reading file into memory…');
+    await yieldUI();
+    var buf=await file.arrayBuffer();
+    var bytes=new Uint8Array(buf);
+
+    // Check OLE/CFB magic header: D0 CF 11 E0
+    var isOle=(bytes.length>=8&&bytes[0]===0xD0&&bytes[1]===0xCF&&bytes[2]===0x11&&bytes[3]===0xE0);
+    if(isOle){
+      // Check if it looks like legacy .xls vs password-encrypted .xlsx/.xlsm
+      if(lowerName.endsWith('.xls')){
+        throw {code:'UNSUPPORTED_FORMAT',warn:true,message:'Legacy .xls (Excel 97–2003) files are not supported. Only modern .xlsx and .xlsm workbooks can be inspected — open the file in Excel and save it as .xlsx first.'};
+      }
+      throw {code:'ENCRYPTED',message:'This file is encrypted — open it in Excel and remove the password first.'};
+    }
+
+    if(lowerName.endsWith('.xls')){
+      throw {code:'UNSUPPORTED_FORMAT',warn:true,message:'Legacy .xls files are not supported. Only modern .xlsx and .xlsm workbooks can be inspected.'};
+    }
+
+    setProgress(18,'Parsing ZIP directory…');
+    await yieldUI();
+    var zip;
+    try{
+      zip=parseZipIndex(bytes);
+    }catch(e){
+      if(e&&e.message==='NOT_ZIP'){
+        throw {code:'NOT_ZIP',message:'This file is not a valid .xlsx or .xlsm workbook (not a ZIP archive).'};
+      }
+      throw {code:'CORRUPT',message:'This file appears to be corrupted or incomplete and could not be read.'};
+    }
+
+    // Check if an .ods file was renamed to .xlsx
+    var mimeTxt=await readZipText(zip,'mimetype');
+    if(mimeTxt&&mimeTxt.indexOf('oasis.opendocument')!==-1){
+      throw {code:'UNSUPPORTED_FORMAT',warn:true,message:'This file is an OpenDocument (.ods) spreadsheet, not an Excel workbook. Only .xlsx and .xlsm files are supported.'};
+    }
+
+    // Locate main workbook XML via _rels/.rels (fallback xl/workbook.xml)
+    setProgress(26,'Reading workbook structure…');
+    await yieldUI();
+    var rootRels=await readRels(zip,'');
+    var wbPath='xl/workbook.xml';
+    for(var ri=0;ri<rootRels.list.length;ri++){
+      if(/\/officeDocument$/i.test(rootRels.list[ri].type)){
+        wbPath=rootRels.list[ri].resolved;
+        break;
+      }
+    }
+    var wbXmlTxt=await readZipText(zip,wbPath);
+    if(!wbXmlTxt){
+      throw {code:'NOT_XLSX',message:'This ZIP archive is not an Excel workbook (missing xl/workbook.xml).'};
+    }
+    var wbDoc=parseXml(wbXmlTxt);
+    var wbRels=await readRels(zip,wbPath);
+
+    // Persons map for threaded comments
+    var personsMap=Object.create(null);
+    for(var pi=0;pi<wbRels.list.length;pi++){
+      if(/\/person$/i.test(wbRels.list[pi].type)){
+        var pTxt=await readZipText(zip,wbRels.list[pi].resolved);
+        if(pTxt){
+          try{
+            var pDoc=parseXml(pTxt);
+            var pEls=byLocal(pDoc,'person');
+            for(var k=0;k<pEls.length;k++){
+              var pid=attrVal(pEls[k],'id');
+              var pname=attrVal(pEls[k],'displayName')||attrVal(pEls[k],'userId')||'';
+              if(pid)personsMap[pid]=pname;
+            }
+          }catch(e){}
+        }
+      }
+    }
+
+    // Workbook protection
+    var wbProtEl=firstLocal(wbDoc,'workbookProtection');
+    var workbookProtected=!!wbProtEl;
+
+    // Sheets in workbook order
+    var sheetEls=byLocal(wbDoc,'sheet');
+    var sheets=[];
+    for(var si=0;si<sheetEls.length;si++){
+      var sEl=sheetEls[si];
+      var sName=attrVal(sEl,'name')||('Sheet '+(si+1));
+      var rId=attrVal(sEl,'id')||'';
+      var rawState=(attrVal(sEl,'state')||'visible').trim();
+      var state=rawState==='veryHidden'?'veryHidden':(rawState==='hidden'?'hidden':'visible');
+      var rel=wbRels.byId[rId];
+      var sheetType='Worksheet';
+      if(rel){
+        if(/\/chartsheet$/i.test(rel.type))sheetType='Chart sheet';
+        else if(/\/dialogsheet$/i.test(rel.type))sheetType='Dialog sheet';
+        else if(/\/macrosheet$/i.test(rel.type))sheetType='Macro sheet';
+      }
+      sheets.push({
+        index:si+1,
+        name:sName,
+        state:state,
+        sheetType:sheetType,
+        partPath:rel?rel.resolved:'',
+        dimension:'',
+        hiddenRows:0,
+        hiddenCols:0,
+        hiddenColsLabel:'',
+        protected:false,
+        protectionHasPassword:false,
+        comments:[]
+      });
+    }
+
+    // Inspect each sheet + its comments
+    for(var idx=0;idx<sheets.length;idx++){
+      var sh=sheets[idx];
+      var pct=30+((idx+1)/Math.max(1,sheets.length))*46;
+      setProgress(pct,'Inspecting sheet '+(idx+1)+' of '+sheets.length+': '+sh.name);
+      await yieldUI();
+
+      if(sh.partPath){
+        var shXml=await readZipText(zip,sh.partPath);
+        if(shXml){
+          var parsed=await inspectSheetXml(shXml,sh.sheetType);
+          sh.dimension=parsed.dimension;
+          sh.hiddenRows=parsed.hiddenRows;
+          sh.hiddenCols=parsed.hiddenCols;
+          sh.hiddenColsLabel=parsed.hiddenColsLabel;
+          sh.protected=parsed.protected;
+          sh.protectionHasPassword=parsed.protectionHasPassword;
+        }
+        var sRels=await readRels(zip,sh.partPath);
+        var legacyCmts=[];
+        var threadedCmts=[];
+        for(var sr=0;sr<sRels.list.length;sr++){
+          var sRel=sRels.list[sr];
+          if(/\/comments$/i.test(sRel.type)){
+            legacyCmts=legacyCmts.concat(await parseLegacyComments(zip,sRel.resolved));
+          }else if(/\/threadedComment$/i.test(sRel.type)){
+            threadedCmts=threadedCmts.concat(await parseThreadedComments(zip,sRel.resolved,personsMap));
+          }
+        }
+        // Deduplicate Excel's compatibility mirror legacy comments when threaded comments exist on the same ref
+        if(threadedCmts.length&&legacyCmts.length){
+          var threadedRefs=Object.create(null);
+          threadedCmts.forEach(function(tc){if(tc.ref)threadedRefs[tc.ref.toUpperCase()]=true;});
+          legacyCmts=legacyCmts.filter(function(lc){
+            if(lc.ref&&threadedRefs[lc.ref.toUpperCase()]&&/^\[Threaded comment\]/i.test(lc.text)){
+              return false;
+            }
+            return true;
+          });
+        }
+        sh.comments=legacyCmts.concat(threadedCmts);
+      }
+    }
+
+    // Defined names
+    setProgress(82,'Checking defined names & external links…');
+    await yieldUI();
+    var definedNames=[];
+    var dnEls=byLocal(wbDoc,'definedName');
+    for(var di=0;di<dnEls.length;di++){
+      var dn=dnEls[di];
+      var dName=attrVal(dn,'name')||'';
+      var dHidden=isTruthyAttr(attrVal(dn,'hidden'));
+      var localIdx=attrVal(dn,'localSheetId');
+      var scope='Workbook';
+      if(localIdx!==null&&localIdx!==''){
+        var lNum=parseInt(localIdx,10);
+        scope=(!isNaN(lNum)&&sheets[lNum])?('Sheet: '+sheets[lNum].name):('Sheet #'+localIdx);
+      }
+      definedNames.push({
+        name:dName,
+        hidden:dHidden,
+        builtin:dName.indexOf('_xlnm.')===0,
+        scope:scope,
+        formula:(dn.textContent||'').trim()
+      });
+    }
+
+    // External links
+    var externalLinks=[];
+    var extPaths=Object.create(null);
+    zip.entries.forEach(function(en){
+      if(/^xl\/externalLinks\/externalLink\d+\.xml$/i.test(en.name)){
+        extPaths[en.name.toLowerCase()]=en.name;
+      }
+    });
+    wbRels.list.forEach(function(r){
+      if(/\/externalLink$/i.test(r.type)&&r.resolved){
+        extPaths[r.resolved.toLowerCase()]=r.resolved;
+      }
+    });
+    var extKeys=Object.keys(extPaths);
+    for(var ei=0;ei<extKeys.length;ei++){
+      var ep=extPaths[extKeys[ei]];
+      var eRels=await readRels(zip,ep);
+      var targets=[];
+      eRels.list.forEach(function(er){if(er.target)targets.push(er.target);});
+      var eXmlTxt=await readZipText(zip,ep);
+      var cachedSheets=[];
+      var linkKind='External workbook';
+      if(eXmlTxt){
+        try{
+          var eDoc=parseXml(eXmlTxt);
+          var dde=firstLocal(eDoc,'ddeLink');
+          var ole=firstLocal(eDoc,'oleLink');
+          if(dde){
+            linkKind='DDE link';
+            var svc=attrVal(dde,'ddeService')||'', top=attrVal(dde,'ddeTopic')||'';
+            if(svc||top)targets.push((svc?svc+' | ':'')+top);
+          }else if(ole){
+            linkKind='OLE link';
+            var prog=attrVal(ole,'progId')||'';
+            if(prog)targets.push(prog);
+          }
+          byLocal(eDoc,'sheetName').forEach(function(sn){
+            var v=attrVal(sn,'val');
+            if(v)cachedSheets.push(v);
+          });
+        }catch(e){}
+      }
+      externalLinks.push({
+        part:ep,
+        kind:linkKind,
+        targets:targets.length?targets:['(target path not specified)'],
+        cachedSheets:cachedSheets
+      });
+    }
+
+    // Document properties (core.xml + app.xml)
+    setProgress(90,'Reading document properties & embedded files…');
+    await yieldUI();
+    var props={
+      creator:'',lastModifiedBy:'',company:'',manager:'',
+      created:'',modified:'',title:'',subject:'',application:''
+    };
+    var coreTxt=await readZipText(zip,'docProps/core.xml');
+    if(coreTxt){
+      try{
+        var cDoc=parseXml(coreTxt);
+        var getP=function(tag){var el=firstLocal(cDoc,tag);return el?(el.textContent||'').trim():'';};
+        props.creator=getP('creator');
+        props.lastModifiedBy=getP('lastModifiedBy');
+        props.created=fmtDate(getP('created'));
+        props.modified=fmtDate(getP('modified'));
+        props.title=getP('title');
+        props.subject=getP('subject');
+      }catch(e){}
+    }
+    var appTxt=await readZipText(zip,'docProps/app.xml');
+    if(appTxt){
+      try{
+        var aDoc=parseXml(appTxt);
+        var getA=function(tag){var el=firstLocal(aDoc,tag);return el?(el.textContent||'').trim():'';};
+        props.company=getA('Company');
+        props.manager=getA('Manager');
+        var appName=getA('Application');
+        var appVer=getA('AppVersion');
+        props.application=appName?(appName+(appVer?' ('+appVer+')':'')):'';
+      }catch(e){}
+    }
+
+    // Macros, images, embedded objects, ActiveX
+    var vbaEntry=null;
+    var mediaEntries=[];
+    var embedEntries=[];
+    var activeXCount=0;
+    zip.entries.forEach(function(en){
+      var ln=en.name.toLowerCase();
+      if(!ln||ln[ln.length-1]==='/')return;
+      if(/(^|\/)vbaproject\.bin$/.test(ln))vbaEntry=en;
+      else if(ln.indexOf('xl/media/')===0)mediaEntries.push(en.name);
+      else if(ln.indexOf('xl/embeddings/')===0)embedEntries.push(en.name);
+      else if(/^xl\/activex\/activex\d+\.xml$/.test(ln))activeXCount++;
+    });
+
+    var macroSheets=sheets.filter(function(s){return s.sheetType==='Macro sheet';});
+
+    setProgress(100,'Done');
+    return {
+      fileName:name,
+      fileSize:file.size,
+      entryCount:zip.entries.length,
+      sheets:sheets,
+      definedNames:definedNames,
+      externalLinks:externalLinks,
+      props:props,
+      hasVba:!!vbaEntry,
+      vbaSize:vbaEntry?vbaEntry.uncompSize:0,
+      hasMacroSheets:macroSheets.length>0,
+      workbookProtected:workbookProtected,
+      mediaEntries:mediaEntries,
+      embedEntries:embedEntries,
+      activeXCount:activeXCount
+    };
+  }
+
+  /* ===== Risk flags & sharing suggestion ===== */
+  function analyzeRisks(r){
+    var flags=[];
+    var hiddenSheets=r.sheets.filter(function(s){return s.state==='hidden';});
+    var veryHiddenSheets=r.sheets.filter(function(s){return s.state==='veryHidden';});
+    var visibleSheets=r.sheets.filter(function(s){return s.state==='visible';});
+    var protectedSheets=r.sheets.filter(function(s){return s.protected;});
+
+    var totalComments=0, totalHiddenRows=0, totalHiddenCols=0;
+    r.sheets.forEach(function(s){
+      totalComments+=s.comments.length;
+      totalHiddenRows+=s.hiddenRows;
+      totalHiddenCols+=s.hiddenCols;
+    });
+    var hiddenNames=r.definedNames.filter(function(n){return n.hidden;});
+
+    if(veryHiddenSheets.length){
+      flags.push({sev:'high',text:veryHiddenSheets.length+(veryHiddenSheets.length===1?' very hidden sheet':' very hidden sheets')+' ('+veryHiddenSheets.map(function(s){return s.name;}).join(', ')+')'});
+    }
+    if(hiddenSheets.length){
+      flags.push({sev:'high',text:hiddenSheets.length+(hiddenSheets.length===1?' hidden sheet':' hidden sheets')+' ('+hiddenSheets.map(function(s){return s.name;}).join(', ')+')'});
+    }
+    if(totalComments){
+      flags.push({sev:'high',text:totalComments+(totalComments===1?' comment':' comments')});
+    }
+    if(r.hasVba||r.hasMacroSheets){
+      flags.push({sev:'high',text:r.hasVba?'Macros present (vbaProject.bin)':'Excel 4.0 macro sheet present'});
+    }
+    if(r.externalLinks.length){
+      flags.push({sev:'high',text:r.externalLinks.length+(r.externalLinks.length===1?' external link':' external links')});
+    }
+    if(totalHiddenRows){
+      flags.push({sev:'warn',text:totalHiddenRows.toLocaleString()+(totalHiddenRows===1?' hidden row':' hidden rows')});
+    }
+    if(totalHiddenCols){
+      flags.push({sev:'warn',text:totalHiddenCols.toLocaleString()+(totalHiddenCols===1?' hidden column':' hidden columns')});
+    }
+    if(hiddenNames.length){
+      flags.push({sev:'warn',text:hiddenNames.length+(hiddenNames.length===1?' hidden defined name':' hidden defined names')});
+    }
+    if(r.embedEntries.length){
+      flags.push({sev:'warn',text:r.embedEntries.length+(r.embedEntries.length===1?' embedded object':' embedded objects')});
+    }
+    if(r.props.creator){
+      flags.push({sev:'info',text:'Author name stored: '+r.props.creator});
+    }
+    if(r.props.lastModifiedBy&&r.props.lastModifiedBy!==r.props.creator){
+      flags.push({sev:'info',text:'Last modified by: '+r.props.lastModifiedBy});
+    }
+    if(r.props.company){
+      flags.push({sev:'info',text:'Company stored: '+r.props.company});
+    }
+    if(protectedSheets.length){
+      flags.push({sev:'info',text:protectedSheets.length+(protectedSheets.length===1?' protected sheet':' protected sheets')});
+    }
+
+    var highCount=flags.filter(function(f){return f.sev==='high';}).length;
+    var warnCount=flags.filter(function(f){return f.sev==='warn';}).length;
+    var level=highCount?'high':((warnCount||flags.length)?'med':'clean');
+
+    // Heuristic sharing suggestion
+    var rec='';
+    var customerRe=/\b(quote|quotation|invoice|proposal|estimate|summary|client|customer|statement|offer|report|cover|bill|receipt)\b/i;
+    var internalRe=/\b(cost|costs|margin|markup|internal|calc|calculation|workings|pricing|price\s*list|draft|notes|raw|data|backup|staff|salary|payroll|profit|budget|helper|lookup)\b/i;
+    var anyHiddenTabs=hiddenSheets.length+veryHiddenSheets.length>0;
+
+    if(anyHiddenTabs&&visibleSheets.length===1){
+      rec='Suggestion: Only sheet "'+visibleSheets[0].name+'" looks customer-facing — consider exporting that sheet alone as PDF (File → Export / Print → Print Active Sheets) instead of sending the full workbook.';
+    }else if(visibleSheets.length>1&&(anyHiddenTabs||totalComments||totalHiddenRows||totalHiddenCols)){
+      var likelyCustomer=visibleSheets.filter(function(s){return customerRe.test(s.name)&&!internalRe.test(s.name);});
+      var likelyInternal=visibleSheets.filter(function(s){return internalRe.test(s.name);});
+      if(likelyCustomer.length===1&&(anyHiddenTabs||likelyInternal.length>0)){
+        rec='Suggestion: Only sheet "'+likelyCustomer[0].name+'" looks customer-facing — consider exporting that sheet alone as PDF (File → Export / Print → Print Active Sheets) so internal or hidden tabs are not included.';
+      }else if(anyHiddenTabs){
+        rec='Suggestion: This workbook contains '+(hiddenSheets.length+veryHiddenSheets.length)+' hidden tab'+(hiddenSheets.length+veryHiddenSheets.length===1?'':'s')+' alongside '+visibleSheets.length+' visible sheets — consider exporting only the sheet(s) your recipient needs as PDF (File → Export / Print → Print Active Sheets), or copying them into a new clean workbook.';
+      }else{
+        rec='Suggestion: Review the flagged items above before sending. If the recipient does not need live formulas, exporting the relevant sheet(s) as PDF (File → Export / Print → Print Active Sheets) is usually the cleanest way to avoid sharing comments, hidden rows/columns, or metadata.';
+      }
+    }else if(highCount||warnCount){
+      rec='Suggestion: Review the flagged items above before sending. You can clean comments, hidden rows/columns, links, and metadata in Excel (File → Info → Check for Issues → Inspect Document), or export only the needed sheet as PDF (File → Export / Print → Print Active Sheets).';
+    }else if(flags.length){
+      rec='Suggestion: No hidden sheets, comments, or macros were found, though document metadata or sheet protection is present. If you prefer to strip author/company properties, run File → Info → Check for Issues → Inspect Document in Excel before sharing.';
+    }else{
+      rec='No hidden sheets, hidden rows/columns, comments, external links, macros, or saved author metadata were found. Still do a quick check of visible cells and formulas before sharing.';
+    }
+
+    return {
+      level:level,
+      flags:flags,
+      rec:rec,
+      hiddenSheetsCount:hiddenSheets.length,
+      veryHiddenSheetsCount:veryHiddenSheets.length,
+      totalComments:totalComments,
+      totalHiddenRows:totalHiddenRows,
+      totalHiddenCols:totalHiddenCols,
+      hiddenNamesCount:hiddenNames.length,
+      protectedSheetsCount:protectedSheets.length
+    };
+  }
+
+  /* ===== Plain-text report builder (Copy + Download .txt) ===== */
+  function buildPlainTextReport(r,risk){
+    var lines=[];
+    lines.push('EXCEL WORKBOOK INSPECTION REPORT');
+    lines.push('================================');
+    lines.push('File: '+r.fileName+' ('+fmtSize(r.fileSize)+')');
+    lines.push('Inspected: '+new Date().toISOString().replace('T',' ').replace(/\.\d+Z$/,' UTC'));
+    lines.push('');
+
+    lines.push('REVIEW BEFORE SHARING');
+    lines.push('---------------------');
+    var statusLabel=risk.level==='high'?'ATTENTION NEEDED':(risk.level==='med'?'REVIEW RECOMMENDED':'LOOKS CLEAN');
+    lines.push('Status: '+statusLabel);
+    if(risk.flags.length){
+      risk.flags.forEach(function(f){lines.push('  - '+f.text);});
+    }else{
+      lines.push('  - No risk flags detected.');
+    }
+    lines.push('');
+    lines.push(risk.rec);
+    lines.push('');
+
+    lines.push('SHEETS IN WORKBOOK ORDER ('+r.sheets.length+')');
+    lines.push('--------------------------------');
+    r.sheets.forEach(function(s){
+      var st=s.state==='veryHidden'?'VERY HIDDEN':(s.state==='hidden'?'HIDDEN':'Visible');
+      var colTxt=s.hiddenCols+(s.hiddenColsLabel?' ('+s.hiddenColsLabel+')':'');
+      lines.push(
+        s.index+'. '+s.name+' ['+s.sheetType+']'
+        +' | State: '+st
+        +' | Range: '+(s.dimension||'—')
+        +' | Hidden rows: '+s.hiddenRows
+        +' | Hidden cols: '+colTxt
+        +' | Comments: '+s.comments.length
+        +' | Protected: '+(s.protected?'Yes':'No')
+      );
+      s.comments.forEach(function(c){
+        var kind=c.kind==='threaded'?(c.isReply?'Threaded reply':'Threaded comment'):'Comment';
+        var who=c.author?' by '+c.author:'';
+        var res=c.resolved?' [Resolved]':'';
+        lines.push('     * ['+(c.ref||'?')+'] '+kind+who+res+': '+c.text.replace(/\r?\n/g,' / '));
+      });
+    });
+    lines.push('');
+
+    lines.push('DOCUMENT PROPERTIES');
+    lines.push('-------------------');
+    lines.push('Creator / Author:  '+(r.props.creator||'—'));
+    lines.push('Last modified by:  '+(r.props.lastModifiedBy||'—'));
+    lines.push('Company:           '+(r.props.company||'—'));
+    lines.push('Created:           '+(r.props.created||'—'));
+    lines.push('Modified:          '+(r.props.modified||'—'));
+    if(r.props.manager)lines.push('Manager:           '+r.props.manager);
+    if(r.props.title)lines.push('Title:             '+r.props.title);
+    if(r.props.application)lines.push('Application:       '+r.props.application);
+    lines.push('');
+
+    lines.push('MACROS, PROTECTION & EMBEDDED CONTENT');
+    lines.push('-------------------------------------');
+    lines.push('VBA macros (vbaProject.bin): '+(r.hasVba?'YES ('+fmtSize(r.vbaSize)+')':'No'));
+    if(r.hasMacroSheets)lines.push('Excel 4.0 macro sheets:      YES');
+    lines.push('Workbook structure locked:   '+(r.workbookProtected?'Yes':'No'));
+    var protNames=r.sheets.filter(function(s){return s.protected;}).map(function(s){return s.name;});
+    lines.push('Protected sheets:            '+(protNames.length?protNames.join(', '):'None'));
+    lines.push('Embedded images (xl/media):  '+r.mediaEntries.length);
+    lines.push('Embedded objects:            '+r.embedEntries.length+(r.embedEntries.length?' ('+r.embedEntries.map(function(x){return x.split('/').pop();}).join(', ')+')':''));
+    if(r.activeXCount)lines.push('ActiveX controls:            '+r.activeXCount);
+    lines.push('');
+
+    lines.push('DEFINED NAMES ('+r.definedNames.length+')');
+    lines.push('-------------------');
+    if(!r.definedNames.length){
+      lines.push('None');
+    }else{
+      r.definedNames.forEach(function(n){
+        lines.push('  - '+n.name+(n.hidden?' [HIDDEN]':'')+' ('+n.scope+') = '+n.formula);
+      });
+    }
+    lines.push('');
+
+    lines.push('EXTERNAL LINKS ('+r.externalLinks.length+')');
+    lines.push('--------------------');
+    if(!r.externalLinks.length){
+      lines.push('None');
+    }else{
+      r.externalLinks.forEach(function(l,i){
+        lines.push('  '+(i+1)+'. ['+l.kind+'] '+l.targets.join(', ')+(l.cachedSheets.length?' (sheets: '+l.cachedSheets.join(', ')+')':''));
+      });
+    }
+    lines.push('');
+    lines.push('Generated locally in browser by Xnipertools Excel Workbook Inspector.');
+    return lines.join('\n');
+  }
+
+  /* ===== Render UI ===== */
+  var currentReportText='';
+  var currentFileBase='workbook';
+
+  function renderReport(r){
+    var risk=analyzeRisks(r);
+    currentReportText=buildPlainTextReport(r,risk);
+    currentFileBase=r.fileName.replace(/\.(xlsx|xlsm)$/i,'')||'workbook';
+
+    $('xiFileName').textContent=r.fileName;
+    $('xiFileMeta').textContent=fmtSize(r.fileSize)+' · '+r.sheets.length+(r.sheets.length===1?' sheet':' sheets')+' · '+r.entryCount+' archive parts';
+
+    // Review before sharing card
+    var rev=$('xiReview');
+    rev.className='xi-review risk-'+risk.level;
+    var vEl=$('xiVerdict');
+    if(risk.level==='high'){vEl.className='xi-verdict high';vEl.textContent='Attention needed';}
+    else if(risk.level==='med'){vEl.className='xi-verdict med';vEl.textContent='Review recommended';}
+    else{vEl.className='xi-verdict clean';vEl.textContent='Looks clean';}
+
+    if(risk.flags.length){
+      $('xiFlags').innerHTML=risk.flags.map(function(f){
+        var ic=f.sev==='high'?'🚨':(f.sev==='warn'?'⚠️':'ℹ️');
+        return '<span class="xi-flag sev-'+f.sev+'">'+ic+' '+escHtml(f.text)+'</span>';
+      }).join('');
+    }else{
+      $('xiFlags').innerHTML='<span class="xi-flag sev-ok">✓ No hidden tabs, comments, macros, or personal metadata found</span>';
+    }
+    $('xiRec').textContent=risk.rec;
+
+    // KPI strip
+    var hiddenTabTotal=risk.hiddenSheetsCount+risk.veryHiddenSheetsCount;
+    $('xiKpis').innerHTML=[
+      {n:r.sheets.length,l:'Total sheets',cls:''},
+      {n:hiddenTabTotal,l:'Hidden / Very hidden',cls:risk.veryHiddenSheetsCount?'alert':(hiddenTabTotal?'warn':'ok')},
+      {n:risk.totalHiddenRows.toLocaleString(),l:'Hidden rows',cls:risk.totalHiddenRows?'warn':''},
+      {n:risk.totalHiddenCols.toLocaleString(),l:'Hidden cols',cls:risk.totalHiddenCols?'warn':''},
+      {n:risk.totalComments,l:'Comments',cls:risk.totalComments?'alert':''},
+      {n:r.externalLinks.length,l:'External links',cls:r.externalLinks.length?'alert':''}
+    ].map(function(k){
+      return '<div class="xi-kpi"><div class="n '+k.cls+'">'+escHtml(k.n)+'</div><div class="l">'+escHtml(k.l)+'</div></div>';
+    }).join('');
+
+    // Sheets table
+    $('xiSheetCount').textContent=r.sheets.length;
+    var tbody=$('xiSheetsBody');
+    if(!r.sheets.length){
+      tbody.innerHTML='<tr><td colspan="8" class="xi-empty">No worksheets found in workbook.xml.</td></tr>';
+    }else{
+      var rowsHtml=[];
+      r.sheets.forEach(function(s,idx){
+        var rowCls=s.state==='veryHidden'?'row-veryhidden':(s.state==='hidden'?'row-hidden':'');
+        var visPill=s.state==='veryHidden'
+          ? '<span class="xi-pill vhid">⛔ Very hidden</span>'
+          : (s.state==='hidden'
+            ? '<span class="xi-pill hid">🙈 Hidden</span>'
+            : '<span class="xi-pill vis">👁️ Visible</span>');
+        var typeTag=s.sheetType!=='Worksheet'?'<span class="xi-sh-type">'+escHtml(s.sheetType)+'</span>':'';
+        var colCell=s.hiddenCols
+          ? '<b>'+s.hiddenCols.toLocaleString()+'</b>'+(s.hiddenColsLabel?'<span class="xi-subnote">'+escHtml(s.hiddenColsLabel)+'</span>':'')
+          : '<span class="muted">0</span>';
+        var rowCell=s.hiddenRows
+          ? '<b>'+s.hiddenRows.toLocaleString()+'</b>'
+          : '<span class="muted">0</span>';
+        var cmtCell=s.comments.length
+          ? '<button type="button" class="xi-cmt-toggle" data-cmt-idx="'+idx+'" aria-expanded="false">💬 '+s.comments.length+' <span class="chev">▸</span></button>'
+          : '<span class="muted">0</span>';
+        var protCell=s.protected
+          ? '<span class="xi-pill prot">🔒 Protected</span>'+(s.protectionHasPassword?'<span class="xi-subnote">Password hash</span>':'')
+          : '<span class="muted">No</span>';
+
+        rowsHtml.push(
+          '<tr class="'+rowCls+'">'+
+            '<td class="muted">'+s.index+'</td>'+
+            '<td><span class="xi-sh-name">'+escHtml(s.name)+'</span>'+typeTag+'</td>'+
+            '<td>'+visPill+'</td>'+
+            '<td><span class="xi-dim">'+escHtml(s.dimension||'—')+'</span></td>'+
+            '<td>'+rowCell+'</td>'+
+            '<td>'+colCell+'</td>'+
+            '<td>'+cmtCell+'</td>'+
+            '<td>'+protCell+'</td>'+
+          '</tr>'
+        );
+
+        if(s.comments.length){
+          var cItems=s.comments.map(function(c){
+            var kLabel=c.kind==='threaded'?(c.isReply?'Threaded reply':'Threaded'):'Note';
+            return '<div class="xi-cmt-item">'+
+              '<div class="xi-cmt-meta">'+
+                '<span class="xi-cmt-ref">'+escHtml(c.ref||'Cell')+'</span>'+
+                '<span class="xi-cmt-kind">'+escHtml(kLabel)+'</span>'+
+                (c.author?'<span>Author: <b>'+escHtml(c.author)+'</b></span>':'')+
+                (c.date?'<span>'+escHtml(c.date)+'</span>':'')+
+                (c.resolved?'<span class="xi-cmt-kind">Resolved</span>':'')+
+              '</div>'+
+              '<div class="xi-cmt-txt">'+escHtml(c.text||'(empty comment)')+'</div>'+
+            '</div>';
+          }).join('');
+          rowsHtml.push(
+            '<tr class="xi-cmt-row" id="xiCmtRow'+idx+'" style="display:none"><td colspan="8"><div class="xi-cmt-list">'+cItems+'</div></td></tr>'
+          );
+        }
+      });
+      tbody.innerHTML=rowsHtml.join('');
+    }
+
+    // Document properties
+    var propPairs=[
+      ['Creator',r.props.creator],
+      ['Last modified by',r.props.lastModifiedBy],
+      ['Company',r.props.company],
+      ['Created',r.props.created],
+      ['Modified',r.props.modified]
+    ];
+    if(r.props.manager)propPairs.push(['Manager',r.props.manager]);
+    if(r.props.title)propPairs.push(['Title',r.props.title]);
+    if(r.props.subject)propPairs.push(['Subject',r.props.subject]);
+    if(r.props.application)propPairs.push(['Application',r.props.application]);
+
+    $('xiPropsList').innerHTML=propPairs.map(function(p){
+      return '<dt>'+escHtml(p[0])+'</dt><dd>'+(p[1]?escHtml(p[1]):'<span class="muted">Not set</span>')+'</dd>';
+    }).join('');
+
+    // Macros, security & embedded
+    var protList=r.sheets.filter(function(s){return s.protected;}).map(function(s){return s.name;});
+    var mediaDesc=r.mediaEntries.length
+      ? r.mediaEntries.length+(r.mediaEntries.length===1?' image / media file':' images / media files')
+      : 'None (0)';
+    var embedDesc=r.embedEntries.length
+      ? r.embedEntries.length+(r.embedEntries.length===1?' embedded object':' embedded objects')+' ('+r.embedEntries.map(function(e){return e.split('/').pop();}).slice(0,5).join(', ')+(r.embedEntries.length>5?'…':'')+')'
+      : 'None (0)';
+    var secPairs=[
+      ['Macros (VBA)',r.hasVba?'<span class="xi-pill vhid">⚠️ Present (vbaProject.bin, '+escHtml(fmtSize(r.vbaSize))+')</span>':(r.hasMacroSheets?'<span class="xi-pill vhid">⚠️ Excel 4.0 macro sheet</span>':'<span class="muted">None detected</span>')],
+      ['Protected sheets',protList.length?escHtml(protList.join(', ')):'<span class="muted">None</span>'],
+      ['Workbook lock',r.workbookProtected?'<span class="xi-pill prot">🔒 Structure protected</span>':'<span class="muted">Not locked</span>'],
+      ['Embedded images',escHtml(mediaDesc)],
+      ['Embedded objects',r.embedEntries.length?'<span class="xi-pill hid">'+escHtml(embedDesc)+'</span>':'<span class="muted">None (0)</span>']
+    ];
+    if(r.activeXCount){
+      secPairs.push(['ActiveX controls','<span class="xi-pill hid">'+r.activeXCount+' control'+(r.activeXCount===1?'':'s')+'</span>']);
+    }
+    $('xiSecList').innerHTML=secPairs.map(function(p){
+      return '<dt>'+escHtml(p[0])+'</dt><dd>'+p[1]+'</dd>';
+    }).join('');
+
+    // Defined names
+    $('xiNamesCount').textContent=r.definedNames.length;
+    if(!r.definedNames.length){
+      $('xiNamesBody').innerHTML='<p class="xi-empty">No defined names found in this workbook.</p>';
+    }else{
+      var renderNameLi=function(n){
+        return '<li class="'+(n.hidden?'flagged':'')+'">'+
+          '<b>'+escHtml(n.name)+'</b> '+
+          (n.hidden?'<span class="xi-pill hid">Hidden</span> ':'')+
+          (n.builtin?'<span class="xi-sh-type">Built-in</span> ':'')+
+          '<span class="muted">('+escHtml(n.scope)+')</span>'+
+          '<span class="xi-mono">'+escHtml(n.formula||'—')+'</span>'+
+        '</li>';
+      };
+      // Show hidden names first, then others (collapse if > 6)
+      var sortedNames=r.definedNames.slice().sort(function(a,b){return (b.hidden?1:0)-(a.hidden?1:0);});
+      var initial=sortedNames.slice(0,6);
+      var rest=sortedNames.slice(6);
+      var html='<ul class="xi-list">'+initial.map(renderNameLi).join('')+'</ul>';
+      if(rest.length){
+        html+='<details class="xi-details-box"><summary>Show '+rest.length+' more defined name'+(rest.length===1?'':'s')+'</summary><ul class="xi-list" style="margin-top:8px">'+rest.map(renderNameLi).join('')+'</ul></details>';
+      }
+      $('xiNamesBody').innerHTML=html;
+    }
+
+    // External links
+    $('xiLinksCount').textContent=r.externalLinks.length;
+    if(!r.externalLinks.length){
+      $('xiLinksBody').innerHTML='<p class="xi-empty">No external links detected.</p>';
+    }else{
+      $('xiLinksBody').innerHTML='<ul class="xi-list">'+r.externalLinks.map(function(l){
+        return '<li class="flagged">'+
+          '<b>'+escHtml(l.kind)+'</b>'+
+          '<span class="xi-mono">'+escHtml(l.targets.join(' · '))+'</span>'+
+          (l.cachedSheets.length?'<span class="xi-subnote">Referenced tabs: '+escHtml(l.cachedSheets.join(', '))+'</span>':'')+
+        '</li>';
+      }).join('')+'</ul>';
+    }
+
+    $('xiReport').style.display='';
+  }
+
+  /* ===== Events ===== */
+  var busy=false;
+  async function handleFile(file){
+    if(!file||busy)return;
+    busy=true;
+    clearError();
+    $('xiReport').style.display='none';
+    try{
+      var report=await inspectWorkbookFile(file);
+      hideProgress();
+      renderReport(report);
+    }catch(err){
+      hideProgress();
+      if(err&&err.message){
+        if(err.message==='NO_DECOMPRESSION_STREAM'){
+          showError('Your browser does not support native DecompressionStream. Please update your browser to inspect .xlsx files.');
+        }else if(err.message==='ZIP_ENCRYPTED'){
+          showError('This file is encrypted — open it in Excel and remove the password first.');
+        }else if(err.message==='CORRUPT_XML'||err.message==='CORRUPT_ZIP'){
+          showError('This file appears to be corrupted or incomplete and could not be read.');
+        }else{
+          showError(err.message,!!err.warn);
+        }
+      }else{
+        showError('Could not inspect this file. Make sure it is a valid, unencrypted .xlsx or .xlsm workbook.');
+      }
+    }finally{
+      busy=false;
+    }
+  }
+
+  var drop=$('xiDrop'), fileEl=$('xiFile');
+  drop.addEventListener('click',function(){fileEl.click();});
+  drop.addEventListener('keydown',function(e){
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();fileEl.click();}
+  });
+  fileEl.addEventListener('change',function(e){
+    if(e.target.files&&e.target.files[0])handleFile(e.target.files[0]);
+    fileEl.value='';
+  });
+  drop.addEventListener('dragover',function(e){e.preventDefault();drop.classList.add('over');});
+  drop.addEventListener('dragleave',function(){drop.classList.remove('over');});
+  drop.addEventListener('drop',function(e){
+    e.preventDefault();
+    drop.classList.remove('over');
+    if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0]){
+      handleFile(e.dataTransfer.files[0]);
+    }
+  });
+
+  // Expand/collapse comments per sheet
+  $('xiSheetsBody').addEventListener('click',function(e){
+    var btn=e.target.closest('.xi-cmt-toggle');
+    if(!btn)return;
+    var idx=btn.getAttribute('data-cmt-idx');
+    var row=$('xiCmtRow'+idx);
+    if(!row)return;
+    var open=row.style.display==='none';
+    row.style.display=open?'':'none';
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    var chev=btn.querySelector('.chev');
+    if(chev)chev.textContent=open?'▾':'▸';
+  });
+
+  function copyReport(btn){
+    if(!currentReportText)return;
+    var orig=btn.textContent;
+    function ok(){btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=orig;},1500);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(currentReportText).then(ok).catch(function(){fallbackCopy(currentReportText,ok);});
+    }else{
+      fallbackCopy(currentReportText,ok);
+    }
+  }
+  function fallbackCopy(txt,cb){
+    var ta=document.createElement('textarea');
+    ta.value=txt;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');cb();}catch(e){}
+    ta.remove();
+  }
+  function downloadReport(){
+    if(!currentReportText)return;
+    var bl=new Blob([currentReportText],{type:'text/plain;charset=utf-8'});
+    var url=URL.createObjectURL(bl);
+    var a=document.createElement('a');
+    a.href=url;
+    a.download=currentFileBase+'-inspection-report.txt';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url);},2000);
+  }
+
+  $('xiCopyTop').addEventListener('click',function(){copyReport(this);});
+  $('xiCopyBot').addEventListener('click',function(){copyReport(this);});
+  $('xiDlTop').addEventListener('click',downloadReport);
+  $('xiDlBot').addEventListener('click',downloadReport);
+  $('xiReset').addEventListener('click',function(){
+    clearError();
+    hideProgress();
+    $('xiReport').style.display='none';
+    currentReportText='';
+    drop.focus();
+  });
+
+  // Expose pure inspection helper for test verification
+  window.__xtInspectWorkbook=inspectWorkbookFile;
+
+  document.querySelectorAll('.btn').forEach(function(b){
+    b.addEventListener('click',function(e){
+      var r=document.createElement('span');r.className='ripple';
+      var rc=this.getBoundingClientRect(),dd=Math.max(rc.width,rc.height);
+      r.style.width=r.style.height=dd+'px';
+      r.style.left=(e.clientX-rc.left-dd/2)+'px';
+      r.style.top=(e.clientY-rc.top-dd/2)+'px';
+      this.appendChild(r);
+      setTimeout(function(){r.remove();},600);
+    });
+  });
+})();
+</script>
+<script>(function(){var d=document,r=d.documentElement,b=d.getElementById('themeBtn');function mc(t){var m=d.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#f4f6fa':'#0a0a12')}mc(r.getAttribute('data-theme')||'light');if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('xt_theme',n)}catch(e){}mc(n)})})();</script>
+</body>
+</html>

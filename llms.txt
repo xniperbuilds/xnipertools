@@ -36,6 +36,7 @@ Xnipertools (https://xnipertools.com) is a free web-tools hub. No sign-up, no wa
 - [Invoice Generator](https://xnipertools.com/invoice-generator/): Make a professional invoice with your logo, line items, tax and discount, then download a PDF.
 - [Resume / CV Builder](https://xnipertools.com/resume-builder/): Build a clean CV with 10 templates, accent colours and fonts, then download a PDF.
 - [Cheat Sheets](https://xnipertools.com/cheat-sheets/): Keyboard shortcuts and Excel formulas for Excel, Word, PowerPoint, Windows, Chrome, Gmail and VS Code; export a PDF.
+- [Excel Workbook Inspector](https://xnipertools.com/excel-workbook-inspector/): Inspect .xlsx and .xlsm spreadsheets in your browser for hidden and very hidden sheets, hidden rows/columns, comments, external links, macros and metadata before sharing.
 - [School Tools for Teachers](https://xnipertools.com/school-tools/): Make exam papers, MCQ & OMR sheets, result cards, date sheets, attendance registers, admit cards, timetables, applications and certificates in English, Urdu or Arabic; print or save a PDF.
 
 ## Gaming tools (Free Fire)
